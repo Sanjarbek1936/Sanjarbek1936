@@ -3,7 +3,7 @@
 **Backend / Full-stack разработчик · Go · Java (Spring Boot) · Python · DevOps**
 📍 Ташкент, Узбекистан
 
-Довожу продукты от идеи до продакшена: проектирую базу данных и API, пишу фронтенд, поднимаю инфраструктуру и сопровождаю систему после запуска. Хорошо знаю Linux и инфраструктуру. Развиваюсь в безопасности веб- и мобильных приложений (OWASP).
+Проектирую базу данных и API, пишу фронтенд, настраиваю инфраструктуру и деплой. Хорошо знаю Linux и инфраструктуру. Умею эффективно работать с ИИ-инструментами (Claude Code, ChatGPT, Gemini). Развиваюсь в безопасности веб- и мобильных приложений (OWASP).
 
 ---
 
@@ -16,6 +16,7 @@
 **DevOps:** Docker, Nginx, AWS (EC2, RDS, S3, CloudFront, SES), Terraform, GitHub Actions, Ansible
 **Мониторинг:** Grafana, Prometheus, VictoriaMetrics, Loki, Promtail
 **Linux и сети:** Debian, Ubuntu Server, VPS, Tailscale, TCP/IP, DNS, Cisco
+**ИИ:** Claude Code, ChatGPT, Gemini — разработка с ИИ-агентами, ревью кода, промпты
 
 ---
 
